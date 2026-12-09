@@ -1198,6 +1198,24 @@ entries:
     version: 0.5.2
   rundeck:
   - apiVersion: v2
+    appVersion: 6.4.0
+    created: "2026-12-09T16:34:08.053447502Z"
+    description: Rundeck chart for Kubernetes
+    digest: 502b919ac6fc3a68627e2b4d763561ec5dc4d8b2b09c3880e98e954f23eebdd8
+    home: https://github.com/rundeck/rundeck
+    keywords:
+    - rundeck
+    - jobs
+    - automation
+    - operations
+    name: rundeck
+    sources:
+    - https://github.com/EugenMayer/helm-charts/tree/main/charts/rundeck
+    - https://github.com/rundeck/rundeck
+    urls:
+    - https://github.com/EugenMayer/helm-charts/releases/download/rundeck-3.4.0/rundeck-3.4.0.tgz
+    version: 3.4.0
+  - apiVersion: v2
     appVersion: 6.3.0
     created: "2026-10-23T04:24:47.168721965Z"
     description: Rundeck chart for Kubernetes
@@ -3367,4 +3385,4 @@ entries:
     urls:
     - https://github.com/EugenMayer/helm-charts/releases/download/whoami-tls-0.1.0/whoami-tls-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-26T11:53:36.700439611Z"
+generated: "2026-12-09T16:34:08.053838387Z"
