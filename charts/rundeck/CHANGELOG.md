@@ -1,3 +1,7 @@
+## 3.4.1
+
+- Upgrade rundeck to 6.4.1
+
 ## 3.4.0
 
 - Upgrade rundeck to 6.4.0
